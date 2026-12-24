@@ -21,3 +21,9 @@ p {
 ul {
     line-height: 1.8;
 }
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
